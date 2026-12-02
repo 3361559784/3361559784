@@ -157,20 +157,28 @@
 <td><b>Area</b></td>
 </tr>
 <tr>
+<td><a href="https://github.com/moeru-ai/airi/pull/3580">#3580</a></td>
+<td>feat(core-agent): measure context tokens on the provider request</td>
+</tr>
+<tr>
+<td><a href="https://github.com/moeru-ai/airi/pull/3578">#3578</a></td>
+<td>fix(computer-use-mcp): keep unfinished dispatches unconfirmed</td>
+</tr>
+<tr>
+<td><a href="https://github.com/moeru-ai/airi/pull/3579">#3579</a></td>
+<td>fix(computer-use-mcp): reserve operation budget before dispatch</td>
+</tr>
+<tr>
+<td><a href="https://github.com/moeru-ai/airi/pull/3577">#3577</a></td>
+<td>fix(computer-use-mcp): state what computer_verify can prove</td>
+</tr>
+<tr>
 <td><a href="https://github.com/moeru-ai/airi/pull/3612">#3612</a></td>
 <td>chore: remove retired agent research from the product tree</td>
 </tr>
 <tr>
 <td><a href="https://github.com/moeru-ai/airi/pull/3557">#3557</a></td>
 <td>feat(stage-tamagotchi): add a closed Auto approval cage</td>
-</tr>
-<tr>
-<td><a href="https://github.com/moeru-ai/airi/pull/3496">#3496</a></td>
-<td>feat: integrate computer-use MCP, terminal approval, and conversation compact</td>
-</tr>
-<tr>
-<td><a href="https://github.com/moeru-ai/airi/pull/3473">#3473</a></td>
-<td>fix(mcp): avoid redispatch after tool call failures</td>
 </tr>
 </table>
 
