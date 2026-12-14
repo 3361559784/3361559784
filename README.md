@@ -157,28 +157,28 @@
 <td><b>Area</b></td>
 </tr>
 <tr>
+<td><a href="https://github.com/moeru-ai/airi/pull/3803">#3803</a></td>
+<td>feat(computer-use): surface evidence without replaying unknown desktop actions</td>
+</tr>
+<tr>
+<td><a href="https://github.com/moeru-ai/airi/pull/3809">#3809</a></td>
+<td>fix(stage-ui): keep interrupted MCP outcomes unknown</td>
+</tr>
+<tr>
+<td><a href="https://github.com/moeru-ai/airi/pull/3807">#3807</a></td>
+<td>fix(computer-use-mcp): retain partial task memory updates</td>
+</tr>
+<tr>
+<td><a href="https://github.com/moeru-ai/airi/pull/3808">#3808</a></td>
+<td>refactor(computer-use-mcp): share action checks and simplify screenshot handling</td>
+</tr>
+<tr>
 <td><a href="https://github.com/moeru-ai/airi/pull/3658">#3658</a></td>
 <td>fix(computer-use-mcp): wait for Wayland screen-sharing consent</td>
 </tr>
 <tr>
 <td><a href="https://github.com/moeru-ai/airi/pull/3578">#3578</a></td>
 <td>fix(computer-use-mcp): keep unfinished dispatches unconfirmed</td>
-</tr>
-<tr>
-<td><a href="https://github.com/moeru-ai/airi/pull/3579">#3579</a></td>
-<td>fix(computer-use-mcp): reserve operation budget before dispatch</td>
-</tr>
-<tr>
-<td><a href="https://github.com/moeru-ai/airi/pull/3577">#3577</a></td>
-<td>fix(computer-use-mcp): state what computer_verify can prove</td>
-</tr>
-<tr>
-<td><a href="https://github.com/moeru-ai/airi/pull/3496">#3496</a></td>
-<td>feat: integrate computer-use MCP, terminal approval, and conversation compact</td>
-</tr>
-<tr>
-<td><a href="https://github.com/moeru-ai/airi/pull/3473">#3473</a></td>
-<td>fix(mcp): avoid redispatch after tool call failures</td>
 </tr>
 </table>
 
