@@ -157,28 +157,28 @@
 <td><b>Area</b></td>
 </tr>
 <tr>
+<td><a href="https://github.com/moeru-ai/airi/pull/3850">#3850</a></td>
+<td>fix(computer-use-mcp): recheck browser targets and wait for terminal cleanup</td>
+</tr>
+<tr>
+<td><a href="https://github.com/moeru-ai/airi/pull/3848">#3848</a></td>
+<td>test(computer-use-mcp): cover Windows shell selection with a POSIX environment</td>
+</tr>
+<tr>
+<td><a href="https://github.com/moeru-ai/airi/pull/3851">#3851</a></td>
+<td>feat(computer-use-mcp): verify drawing exports after a lost reply</td>
+</tr>
+<tr>
+<td><a href="https://github.com/moeru-ai/airi/pull/3845">#3845</a></td>
+<td>feat(computer-use-mcp): add read-only WebStorm navigation over stdio</td>
+</tr>
+<tr>
 <td><a href="https://github.com/moeru-ai/airi/pull/3803">#3803</a></td>
 <td>feat(computer-use): surface evidence without replaying unknown desktop actions</td>
 </tr>
 <tr>
 <td><a href="https://github.com/moeru-ai/airi/pull/3809">#3809</a></td>
 <td>fix(stage-ui): keep interrupted MCP outcomes unknown</td>
-</tr>
-<tr>
-<td><a href="https://github.com/moeru-ai/airi/pull/3807">#3807</a></td>
-<td>fix(computer-use-mcp): retain partial task memory updates</td>
-</tr>
-<tr>
-<td><a href="https://github.com/moeru-ai/airi/pull/3808">#3808</a></td>
-<td>refactor(computer-use-mcp): share action checks and simplify screenshot handling</td>
-</tr>
-<tr>
-<td><a href="https://github.com/moeru-ai/airi/pull/3658">#3658</a></td>
-<td>fix(computer-use-mcp): wait for Wayland screen-sharing consent</td>
-</tr>
-<tr>
-<td><a href="https://github.com/moeru-ai/airi/pull/3578">#3578</a></td>
-<td>fix(computer-use-mcp): keep unfinished dispatches unconfirmed</td>
 </tr>
 </table>
 
